@@ -10,6 +10,7 @@ ___
 -CSS
 ## Preview
 ![Travel Website Screenshot]
-<img width="1763" height="2547" alt="Screenshot_1-7-2026_112249_127 0 0 1_compressed" src="https://github.com/user-attachments/assets/f1837b89-4765-4fd2-9083-57592cf97869" />
+<img width="1896" height="528" alt="image" src="https://github.com/user-attachments/assets/82f6a485-5463-48a3-b649-dd63c0956799" />
+
 ## Author
 **Swati Patel**
