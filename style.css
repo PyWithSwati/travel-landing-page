@@ -490,7 +490,8 @@ h1{
     margin-top:10px;
 }
 .review-container{
-    height:30vh;
+    height:auto;
+    min-height:30vh;
     width:100%;
     display:flex;
     justify-content: center;
@@ -498,13 +499,15 @@ h1{
     gap:40px;
 }
 #review{
-    height:28vh;
+    height:auto;
+    min-height:220px;
     width:20%;
     border:2px solid rgba(128, 128, 128, 0.361);
     box-shadow:0px 0px 10px rgba(128, 128, 128, 0.38);
     border-radius:10px;
     display:flex;
     flex-direction: column;
+    flex-wrap:wrap;
 }
 #star{
     display:flex;
@@ -547,7 +550,9 @@ h1{
     font-size:18px;
 }
 .help-desk{
-    height:13vh;
+    min-height:90px;
+    height:auto;
+    padding:15px 0;
     width:80%;
     background-color:#1e40af;
     border-radius: 10px;
@@ -556,6 +561,7 @@ h1{
     justify-content:space-evenly;
     margin: 30px auto;
     color:white;
+    flex-wrap:wrap;
 }
 #help{
     display:flex;
